@@ -1,0 +1,7 @@
+启动时间: 周一 2026/03/02 16:10:32.22 
+当前目录: E:\palmDemo\V1\ComparisonWebServer1.2.4-en-server 
+MySQL端口:  
+java version "17.0.12" 2024-07-16 LTS
+Java(TM) SE Runtime Environment (build 17.0.12+8-LTS-286)
+Java HotSpot(TM) 64-Bit Server VM (build 17.0.12+8-LTS-286, mixed mode, sharing)
+开始启动主程序... 

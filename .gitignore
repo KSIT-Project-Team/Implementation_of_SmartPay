@@ -1,0 +1,39 @@
+# Maven build output
+target/
+
+# Compiled/runtime output
+*.class
+
+# Java crash dumps and runtime logs
+hs_err_pid*.log
+replay_pid*.log
+*.log
+
+# Local/runtime files
+BOOT-INF/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local machine / troubleshooting files
+cmd.txt
+cp.txt
+query
+liveness_roi
+server_sonixcamera.txt
+
+# Bundled SDK runtime files - do not commit
+(Java) Palm Vein Module SDK-demo source code instructions and usage files/demo source code(java)/ComparisonWebServer1.2.4-en-server/jdk17/
+(Java) Palm Vein Module SDK-demo source code instructions and usage files/demo source code(java)/ComparisonWebServer1.2.4-en-server/mysql_v8/
+(Java) Palm Vein Module SDK-demo source code instructions and usage files/demo source code(java)/ComparisonWebServer1.2.4-en-server/javaCamerServer.jar
+# Large bundled SDK runtimes
+**/jdk17/
+**/mysql_v8/
+**/javaCamerServer.jar
+.git_old/

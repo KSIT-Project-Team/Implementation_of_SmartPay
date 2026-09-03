@@ -1,0 +1,13 @@
+# SmartPay local configuration
+# Copy this file to config.properties and fill in your local values.
+
+db.url=jdbc:mysql://localhost:3310/smartpay?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=root
+db.password=YOUR_DATABASE_PASSWORD
+
+aes.secret.key=YOUR_AES_SECRET_KEY
+
+# Cashfree configuration
+cashfree_app_id=YOUR_CASHFREE_APP_ID
+cashfree_secret_key=YOUR_CASHFREE_SECRET_KEY
+cashfree_base_url=https://api.cashfree.com/pg
