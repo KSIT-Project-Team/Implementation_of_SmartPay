@@ -1,5 +1,5 @@
 ## Requirements
-
+ 
 ### Hardware Requirements
 
 | Component | Minimum Requirement |
