@@ -1,0 +1,56 @@
+## Requirements
+
+### Hardware Requirements
+
+| Component | Minimum Requirement |
+|---|---|
+| Processor | Intel Core i3 or equivalent |
+| RAM | 4 GB |
+| Storage | 500 MB free space for application files |
+| Biometric Device | Compatible palm-vein scanner |
+| Connectivity | USB port for scanner and internet connection for payment processing |
+
+### Software Requirements
+
+| Component | Requirement |
+|---|---|
+| Operating System | Windows 10 or later |
+| Programming Language | Java |
+| JDK | JDK 17 or compatible version |
+| IDE | IntelliJ IDEA, Eclipse, or VS Code |
+| Database | MySQL Server 8.0 or compatible version |
+| Database Connectivity | JDBC |
+| Build Tool | Apache Maven |
+| Biometric SDK | Vendor-provided palm-vein SDK |
+| Native Integration | Java Native Access (JNA) |
+| Payment Gateway | Cashfree sandbox account |
+| Version Control | Git and GitHub |
+
+### Development Dependencies
+
+The following dependencies and components are required to build and run the application:
+
+- Java Swing for the desktop user interface.
+- MySQL JDBC driver for database connectivity.
+- JNA library for communication between Java and the native biometric SDK.
+- Vendor-specific biometric SDK libraries and drivers.
+- Cashfree payment gateway integration.
+- MySQL database for storing user details, encrypted biometric templates, and transaction records.
+
+### Network Requirements
+
+- Internet connectivity is required for Cashfree payment gateway communication.
+- MySQL connectivity is required for database operations.
+- The biometric scanner must be connected to the merchant's POS computer through USB.
+
+### Configuration Requirements
+
+Before running SmartPay, configure:
+
+1. MySQL database connection details.
+2. Biometric scanner SDK and native library paths.
+3. Cashfree sandbox App ID and Secret Key.
+4. Required Java and Maven environment variables.
+5. Database tables and application configuration files.
+
+**Note:** The requirements listed above are a suggested baseline for the SmartPay application. Verify the exact JDK version, operating system compatibility, hardware specifications, and dependency versions against your implementation and biometric scanner vendor documentation.
