@@ -1,4 +1,4 @@
-﻿# NewProject
+
 # SmartPay – Secure Contactless Biometric Payment System
 
 **SmartPay** is a Java-based desktop payment application that uses palm-vein biometric recognition to authenticate users before processing digital transactions.
